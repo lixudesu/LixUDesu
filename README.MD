@@ -19,11 +19,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://instagram.com/lixudesu"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.deviantart.com/namikawai"><img src="https://img.shields.io/badge/DeviantArt-05CC47?style=for-the-badge&amp;logo=deviantart&amp;logoColor=white" alt="DeviantArt" /></a>
-</p>
-
 <h1 align="left"><strong>O &nbsp; Q U E &nbsp; E U &nbsp; F A Ç O</strong></h1>
 
 <div>
@@ -54,6 +49,10 @@
 <div>
   <img src="https://lanyard.kyrie25.dev/api/224531635247251456?showDisplayName=true&amp;animatedDecoration=true" alt="Status do Discord" width="350" align="left" />
   <div align="center">
+    <p align="center">
+      <a href="https://instagram.com/lixudesu"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+      <a href="https://www.deviantart.com/namikawai"><img src="https://img.shields.io/badge/DeviantArt-05CC47?style=for-the-badge&amp;logo=deviantart&amp;logoColor=white" alt="DeviantArt" /></a>
+    </p>
   </div>
 </div>
 
