@@ -54,11 +54,6 @@
 <div>
   <img src="https://lanyard.kyrie25.dev/api/224531635247251456?showDisplayName=true&amp;animatedDecoration=true" alt="Status do Discord" width="350" align="left" />
   <div align="center">
-    <!-- LinkedIn: adicionar a URL do perfil quando estiver disponível. -->
-    <img src="assets/buttons/linkedin.svg" width="200" height="59" alt="LinkedIn" /><br>
-    <!-- Protteu: adicionar a URL pública quando estiver disponível. -->
-    <img src="assets/buttons/protteu.svg" width="200" height="59" alt="Protteu" /><br>
-    <a href="https://lixu.uwu.ai/"><img src="assets/buttons/portfolio.svg" width="200" height="59" alt="Portfólio" /></a>
   </div>
 </div>
 
